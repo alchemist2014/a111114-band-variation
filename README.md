@@ -72,3 +72,6 @@ From the repository root, run the following commands.
     python3 verification/bands.py | diff - verification/bands.csv
 
 The manuscript, verification programs and data are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+---
+Research directed by Jamar Johnson, independent researcher. ORCID: https://orcid.org/0009-0006-2122-6991 · Research website: https://alchemist2014.github.io/ · Google Scholar: https://scholar.google.com/citations?user=DAL8p6wAAAAJ
