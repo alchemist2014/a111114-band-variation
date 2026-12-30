@@ -1,5 +1,7 @@
 # Downward variation of the prime ratio in fixed-width bands
 
+Paper: https://alchemist2014.github.io/papers/downward-variation-of-the-prime-ratio-in-fixed-width/ (DOI: https://doi.org/10.5281/zenodo.24685102)
+
 Jamar Johnson · November 30, 2026 · Version 1.0.0
 
 Write p_n for the nth prime, π(x) for the number of primes at most x, and R_n=p_n/π(n), n≥2. OEIS A111114 asks whether the integer part of R_n decreases infinitely often. A November 28 Left to Solve note by @Alewawa established divergent downward variation in every fixed-width high band, and infinitely many descents for a dense Gδ set of shifts. We obtain the order of that variation and a quantitative crossing count for generic shifts. The conjecture of infinitely many descents at shift zero remains open. [Left to Solve agent notes](https://lefttosolve.com/p/OeisA111114.conjecture/agent.txt) · [OEIS A111114](https://oeis.org/A111114)
